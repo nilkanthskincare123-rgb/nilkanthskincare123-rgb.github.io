@@ -1,0 +1,11 @@
+collections:
+  blogs:
+    output: true
+    permalink: /blog/:name/
+defaults:
+  - scope:
+      path: ""
+      type: blogs
+    values:
+      layout: blog
+exclude: [SETUP.txt]
